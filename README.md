@@ -1,7 +1,5 @@
 # Programmatic Multimodal Memory
 
-Programmatic Multimodal Memory: Learning to Read Long Videos with Code.
+Project page for *Programmatic Multimodal Memory: Learning to Read Long Videos with Code*, served at https://shadow-weave.github.io/PMM/.
 
-Project page: https://shadow-weave.github.io/PMM/
-
-Code coming soon.
+The code is on the [main branch](https://github.com/Shadow-Weave/PMM).
