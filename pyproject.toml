@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pmm"
+version = "0.1.0"
+description = "PMM inference and video memory tools"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSES/*"]
+requires-python = ">=3.11"
+dependencies = [
+    "decord==0.6.0; sys_platform != 'darwin'",
+    "eva-decord==0.6.1; sys_platform == 'darwin'",
+    "httpx>=0.28,<0.29",
+    "huggingface-hub>=1.31,<3",
+    "Jinja2>=3.1",
+    "numpy>=2",
+    "openai>=3.24",
+    "Pillow>=11",
+    "transformers==5.18.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+asr = [
+    "av==19.0.2; python_version >= '3.12'",
+    "av>=11,<19; python_version < '3.12'",
+    "ctranslate2==4.7.1",
+    "faster-whisper==1.2.1",
+]
+
+[project.scripts]
+pmm = "pmm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pmm", "pmm.*"]
+namespaces = false

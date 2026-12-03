@@ -1,0 +1,7 @@
+include .gitignore
+include THIRD_PARTY_NOTICES.md
+include docs/serving.md
+include examples/hippovlog/README.md
+include examples/hippovlog/prepare.py
+include examples/hippovlog/run.sh
+recursive-include tests *.py
