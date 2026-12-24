@@ -16,6 +16,7 @@
   <a href="https://pypi.org/project/pmm-video/"><img src="https://img.shields.io/pypi/v/pmm-video?label=PyPI&amp;logo=pypi&amp;logoColor=white" alt="pmm-video on PyPI"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.11%2B-3776ab?logo=python&logoColor=white" alt="Python 3.11+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License"></a>
+  <a href="https://paperswithcode.co/api/v1/papers/2611.41408/leaderboard-badge-link?eval=54931"><img src="https://paperswithcode.co/api/v1/papers/2611.41408/leaderboard-badge.svg?eval=54931&amp;live=1" alt="PMM-DeepSeek ranking on EgoLife at Papers with Code"></a>
 </p>
 
 **PMM answers questions about long videos by writing Python.** It builds a searchable timeline once. For each new question, the model decides which parts to read and when to check the original frames.
@@ -47,6 +48,8 @@ Across five multiple-choice benchmarks, training the 9B reader raised average ac
 | LongVideoBench | 75.1 | 75.8 |
 | VideoMME Long | 70.6 | 76.0 |
 | **Average** | **72.70** | **75.82** |
+
+On the [Papers with Code EgoLife leaderboard](https://paperswithcode.co/benchmark/egolife), **PMM-DeepSeek ranks #2** and **PMM-9B ranks #3**, behind only Qwen3.8-Max with memory (December 2026).
 
 <details>
 <summary>Full comparison with other models and video agents</summary>
