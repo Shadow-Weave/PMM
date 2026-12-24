@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pmm-video"
+version = "0.2.0"
+description = "Build searchable video memory and answer questions with timestamped evidence"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "av>=18.1.1,<20",
+    "filelock>=3.16",
+    "httpx>=0.28,<0.29",
+    "Pillow>=11",
+    "pydantic-monty==1.7.0",
+    "tzdata; sys_platform == 'win32'",
+]
+
+[project.urls]
+Repository = "https://github.com/Shadow-Weave/PMM"
+Homepage = "https://shadow-weave.github.io/PMM/"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+sglang = ["transformers==5.18.0", "Jinja2>=3.1"]
+asr = [
+    "ctranslate2==4.7.1",
+    "faster-whisper==1.2.1",
+    "numpy>=2",
+]
+
+[project.scripts]
+pmm-video = "pmm_video.cli:main"
+
+[tool.setuptools]
+packages = ["pmm_video"]
+
+[tool.setuptools.package-data]
+pmm_video = ["SKILL.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
