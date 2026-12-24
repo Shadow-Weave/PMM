@@ -1,7 +1,8 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
-.venv/
+.venv*/
+.ruff_cache/
 build/
 dist/
 *.egg-info/
