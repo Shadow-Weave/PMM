@@ -1,6 +1,6 @@
 # PMM Video Python API
 
-From the repository root, run `python -m pip install ./pmm-video` with Python 3.11+.
+Install with `python -m pip install pmm-video` on Python 3.11+.
 
 `PMM` configures services, `Video` holds an index, and `Result` contains one answer.
 

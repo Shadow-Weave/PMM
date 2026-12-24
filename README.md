@@ -13,6 +13,7 @@
   <a href="https://huggingface.co/Shadow-Weave/PMM-4B"><img src="https://img.shields.io/badge/Model-PMM--4B-ffcc4d?logo=huggingface&logoColor=black" alt="PMM-4B"></a>
   <a href="https://huggingface.co/datasets/Shadow-Weave/PMM-Memory"><img src="https://img.shields.io/badge/Data-PMM--Memory-ffcc4d?logo=huggingface&logoColor=black" alt="PMM-Memory"></a>
   <br>
+  <a href="https://pypi.org/project/pmm-video/"><img src="https://img.shields.io/pypi/v/pmm-video?label=PyPI&amp;logo=pypi&amp;logoColor=white" alt="pmm-video on PyPI"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.11%2B-3776ab?logo=python&logoColor=white" alt="Python 3.11+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License"></a>
 </p>
@@ -88,11 +89,11 @@ Accuracy (%) on two personal-memory benchmarks (EgoLifeQA, HippoVlog) and three 
 
 ## Get started
 
-Use Python 3.11 and run the commands from the repository root. You can install both packages in the same environment.
+Both packages require Python 3.11 or later and can share an environment.
 
 ### Reproduce the HippoVlog evaluation
 
-`pmm` runs multiple-choice evaluation with PMM-9B or PMM-4B.
+`pmm` runs multiple-choice evaluation with PMM-9B or PMM-4B. Install it from the repository root.
 
 ```sh
 python -m pip install .
@@ -105,7 +106,7 @@ python -m pip install .
 `pmm-video` accepts open-ended questions. Replace `recording.mp4` with a local file to preview the indexing work without an API key.
 
 ```sh
-python -m pip install ./pmm-video
+python -m pip install pmm-video
 pmm-video build recording.mp4 --dry-run
 ```
 
@@ -113,7 +114,7 @@ The [quickstart](docs/quickstart.md) walks through asking a question and checkin
 
 ## Examples
 
-Try `pmm-video` on [eight real-world video demos](demo/README.md), from deep-sea dives to robotic assembly.
+[Download the 15-second dive demo](https://github.com/Shadow-Weave/PMM/releases/download/v0.2.0/pmm-video-demo.mp4) (MP4, 4.2 MB) or try [all eight video examples](demo/README.md).
 
 | Scenario | What PMM found |
 | --- | --- |

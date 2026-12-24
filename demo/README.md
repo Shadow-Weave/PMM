@@ -18,7 +18,7 @@ See [two sightings hours apart](#deep-sea) or [a lift hidden by a cut](#roman). 
 From the repository root with Python 3.11+ and curl, download the NIST clip and check the indexing plan. No API key or model request is needed.
 
 ```sh
-python -m pip install ./pmm-video
+python -m pip install pmm-video
 python demo/prepare.py D02 "$HOME/pmm-media" --download
 ```
 

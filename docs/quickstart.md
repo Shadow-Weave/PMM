@@ -4,12 +4,12 @@ Use `pmm-video` to find a moment in a video and check it against the original fo
 
 ## 1. Preview locally
 
-From the repository root, use Python 3.11 or later on macOS or Linux.
+Use Python 3.11 or later on macOS or Linux.
 
 ```sh
 python -m venv .venv
 . .venv/bin/activate
-python -m pip install ./pmm-video
+python -m pip install pmm-video
 pmm-video build recording.mp4 --dry-run --json
 ```
 
@@ -81,14 +81,14 @@ Use `local.load("recording.mp4", asr=False)` to keep all model calls on that ser
 
 - Pass the server’s own `api_key` if required. Custom endpoints receive only explicitly supplied credentials. Use HTTPS outside loopback.
 - `Model.local` also requests zero temperature and `enable_thinking=False`. Use `Model.compatible` for standard parameters.
-- To transcribe on the server, specify `transcription_model` if it supports audio. For local CUDA transcription, run `python -m pip install "./pmm-video[asr]"` and pass `asr=Model.whisper("/models/faster-whisper-large-v3")` to `PMM`. Supply the weights locally.
+- To transcribe on the server, specify `transcription_model` if it supports audio. For local CUDA transcription, run `python -m pip install "pmm-video[asr]"` and pass `asr=Model.whisper("/models/faster-whisper-large-v3")` to `PMM`. Supply the weights locally.
 
 ### Other endpoints
 
 | Goal | Configuration |
 | --- | --- |
 | Official OpenAI Responses API | `OPENAI_API_KEY` and `PMM(provider="openai")` or `--provider openai` |
-| Native SGLang reader | Install `./pmm-video[sglang]` and use `root=Model.sglang("http://127.0.0.1:30000", "/models/PMM-9B")` with a running server and local tokenizer |
+| Native SGLang reader | Install `pmm-video[sglang]` and use `root=Model.sglang("http://127.0.0.1:30000", "/models/PMM-9B")` with a running server and local tokenizer |
 | Paper evaluation | Install the separate [research package](serving.md#install) |
 
 The transport ignores environment proxies. To use a trusted local HTTP CONNECT proxy, set it explicitly on a hosted model, for example `Model.openai(proxy="http://127.0.0.1:8080")`. Include a port and omit credentials and paths. Check `loopback_proxy` in the preview.

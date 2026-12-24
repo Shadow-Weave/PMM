@@ -1,6 +1,6 @@
 # PMM Video examples
 
-Run these commands from the repository root with Python 3.11+ after `python -m pip install ./pmm-video`. Replace the filenames with your recordings.
+Run these commands from the repository root with Python 3.11+ after `python -m pip install pmm-video`. Replace the filenames with your recordings.
 
 Each script prints a local plan. Add `--run` only after checking the destinations. Live requests can send media and text to paid services.
 
